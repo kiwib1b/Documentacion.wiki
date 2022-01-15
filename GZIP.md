@@ -8,3 +8,5 @@ Descomprimir: `gzip -d index.php.gz`
 Comprimir: `zip archivo.zip carpeta`
 
 Descomprimir: `unzip archivo.zip`
+
+Listar: `unzip -l archivo.zip`
