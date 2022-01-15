@@ -2,6 +2,8 @@
 # TAR 
 <a href="https://github.com/kiwib1b/Documentacion/wiki/TARP"><img src="https://img.shields.io/badge/Linux-TAR-blue?style=for-the-badge"></a>
 
+
+
 ## Archivos .tar.gz
 Comprimir: tar -czvf empaquetado.tar.gz /carpeta/a/empaquetar/
 
