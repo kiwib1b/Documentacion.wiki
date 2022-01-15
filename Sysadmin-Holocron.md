@@ -3,7 +3,8 @@
 <a href="https://github.com/kiwib1b/Documentacion/wiki/TARP"><img src="https://img.shields.io/badge/Linux-TAR-blue?style=for-the-badge"></a>
 
 ## Archivos .tar.gz
-Comprimir: <code>tar -czvf empaquetado.tar.gz /carpeta/a/empaquetar/<code>
+Comprimir: 
+<pre>tar -czvf empaquetado.tar.gz /carpeta/a/empaquetar/<pre>
 
 Descomprimir: `tar -zxvf archivo.tar.gz --directory /ruta_del_archivo/carpeta`
 
