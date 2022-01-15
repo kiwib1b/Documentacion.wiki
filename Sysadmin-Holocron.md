@@ -1,6 +1,7 @@
 # Linux
-
 <a href="TAR"><img src="https://img.shields.io/badge/Linux-TAR-blue?style=for-the-badge"></a>
+<a href="https://github.com/kiwib1b/Documentacion/wiki/GZIP"><img src="https://img.shields.io/badge/Linux-GZIP-blue?style=for-the-badge"></a>
+
 # GZIP
 ## Archivos .tar.gz
 Comprimir: tar -czvf empaquetado.tar.gz /carpeta/a/empaquetar/
@@ -12,7 +13,6 @@ Empaquetar: `tar -cvf paquete.tar /dir/a/comprimir/`
 
 Desempaquetar: `tar -xvf paquete.tar`
 
-<a href="https://github.com/kiwib1b/Documentacion/wiki/GZIP"><img src="https://img.shields.io/badge/Linux-GZIP-blue?style=for-the-badge"></a>
 # GZIP
 ## Archivos .gz
 Comprimir: `gzip -9 index.php`
