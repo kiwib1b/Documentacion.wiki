@@ -1,11 +1,8 @@
-> ![[GZIP](https://github.com/kiwib1b/Documentacion/wiki/GZIP)](https://img.shields.io/badge/Linux-GZIP-blue?style=for-the-badge)
+# Linux
+<a href="https://github.com/kiwib1b/Documentacion/wiki/GZIP"><img src="https://img.shields.io/badge/Linux-GZIP-blue?style=for-the-badge"></a>
 
-> [TAR](https://github.com/kiwib1b/Documentacion/wiki/TAR)
+<a href="https://github.com/kiwib1b/Documentacion/wiki/TARP"><img src="https://img.shields.io/badge/Linux-TAR-blue?style=for-the-badge"></a>
 
-> Solaris
-
-https://img.shields.io/endpoint?url=https://github.com/kiwib1b/Documentacion/wiki/GZIP?style=for-the-badge
-
+# Solaris
 
 
-![[GZIP](https://github.com/kiwib1b/Documentacion/wiki/GZIP)](https://img.shields.io/badge/Linux-GZIP-blue?style=for-the-badge)
