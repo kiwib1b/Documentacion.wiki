@@ -1,6 +1,6 @@
 # Linux
-<a href="TAR"><img src="https://img.shields.io/badge/Linux-TAR-blue?style=for-the-badge"></a>
-<a href="https://github.com/kiwib1b/Documentacion/wiki/GZIP"><img src="https://img.shields.io/badge/Linux-GZIP-blue?style=for-the-badge"></a>
+<a href="https://github.com/kiwib1b/Documentacion/wiki/Sysadmin-Holocron#tar"><img src="https://img.shields.io/badge/Linux-TAR-blue?style=for-the-badge"></a>
+<a href="https://github.com/kiwib1b/Documentacion/wiki/Sysadmin-Holocron#gzip"><img src="https://img.shields.io/badge/Linux-GZIP-blue?style=for-the-badge"></a>
 
 # GZIP
 ## Archivos .tar.gz
