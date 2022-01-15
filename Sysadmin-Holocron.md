@@ -28,4 +28,11 @@ Listar: `unzip -l archivo.zip`
 
 # Solaris
 
+	scp root@sc01swlapp1:/root/jdk-8u221-linux-x64.tar.gz /opt
+	scp root@sc01swlapp1:/root/centos-release-7-6.1810.2.el7.centos.x86_64.rpm /opt
+
+	scp root@dgpescposfv02: /home/dgpeacl/RoleceProperties08092020/roleceproperties.zip /home/linux
+        scp rolece.properties root@dgperoposav13:/usr/share/tomcat8/shared/classes/
+        scp rolece.properties root@dgperoposav14:/usr/share/tomcat8/shared/classes/`
+
 
